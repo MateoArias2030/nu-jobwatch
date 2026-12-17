@@ -1,0 +1,2229 @@
+[
+ {
+  "jobIds": [
+   "b0f1b1e2-bf35-4985-82fc-3f6313fe838f"
+  ],
+  "results": [
+   {
+    "jobId": "b0f1b1e2-bf35-4985-82fc-3f6313fe838f",
+    "result": {
+     "data": {
+      "timestamp": "2026-11-18T20:13:43.361Z",
+      "rootActivityId": "51bcae6d-3aec-40f1-92ce-12cbea612c62",
+      "descriptor": {
+       "Select": [
+        {
+         "Kind": 2,
+         "Value": "M0",
+         "Name": "Campus Jobs - Admin list.String_for_button"
+        }
+       ],
+       "Version": 2
+      },
+      "metrics": {
+       "Version": "1.0.0",
+       "Events": [
+        {
+         "Id": "55a117ce-fd5d-468c-af0f-f80aa1dad9c4",
+         "Name": "Execute Semantic Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:13:43.3617537Z",
+         "End": "2026-11-18T20:13:43.3930011Z"
+        },
+        {
+         "Id": "24a8f8bf-bfd7-47ea-8a9b-9a7f5da85927",
+         "ParentId": "55a117ce-fd5d-468c-af0f-f80aa1dad9c4",
+         "Name": "Execute DAX Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:13:43.3617537Z",
+         "End": "2026-11-18T20:13:43.3930011Z",
+         "Metrics": {
+          "RowCount": 1
+         }
+        },
+        {
+         "Id": "C7262F23-6729-4C01-8FA4-225646E6EE39",
+         "ParentId": "24a8f8bf-bfd7-47ea-8a9b-9a7f5da85927",
+         "Name": "Execute Query",
+         "Component": "AS",
+         "Start": "2026-11-18T20:13:43.4Z",
+         "End": "2026-11-18T20:13:43.4Z"
+        },
+        {
+         "Id": "83632558-763F-4B5A-B813-B481AAE242FE",
+         "ParentId": "C7262F23-6729-4C01-8FA4-225646E6EE39",
+         "Name": "Serialize Rowset",
+         "Component": "AS",
+         "Start": "2026-11-18T20:13:43.4Z",
+         "End": "2026-11-18T20:13:43.4Z"
+        }
+       ]
+      },
+      "fromCache": false,
+      "dsr": {
+       "Version": 2,
+       "MinorVersion": 1,
+       "DS": [
+        {
+         "N": "DS0",
+         "PH": [
+          {
+           "DM0": [
+            {
+             "S": [
+              {
+               "N": "M0",
+               "T": 1
+              }
+             ],
+             "M0": "See job details"
+            }
+           ]
+          }
+         ],
+         "IC": true,
+         "HAD": true
+        }
+       ]
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "jobIds": [
+   "c5317d87-8ca7-4093-bf8f-f6fe20988cb4"
+  ],
+  "results": [
+   {
+    "jobId": "c5317d87-8ca7-4093-bf8f-f6fe20988cb4",
+    "result": {
+     "data": {
+      "timestamp": "2026-11-18T20:13:43.361Z",
+      "rootActivityId": "4cf7f278-e319-41f1-a9b1-fe807143176e",
+      "descriptor": {
+       "Select": [
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G0",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Federal Work-Study"
+           },
+           "Calc": "G0",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Federal Work-Study1"
+        }
+       ],
+       "Expressions": {
+        "Primary": {
+         "Groupings": [
+          {
+           "Keys": [
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Federal Work-Study"
+             },
+             "Select": 0
+            }
+           ],
+           "Member": "DM0"
+          }
+         ]
+        }
+       },
+       "Version": 2
+      },
+      "metrics": {
+       "Version": "1.0.0",
+       "Events": [
+        {
+         "Id": "f1d6348c-7881-4aca-8abd-7e1d3078e918",
+         "Name": "Execute Semantic Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:13:43.3617537Z",
+         "End": "2026-11-18T20:13:43.5648774Z"
+        },
+        {
+         "Id": "d072cc16-5452-45e6-ba6c-b30362ceb0a7",
+         "ParentId": "f1d6348c-7881-4aca-8abd-7e1d3078e918",
+         "Name": "Execute DAX Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:13:43.5336289Z",
+         "End": "2026-11-18T20:13:43.5648774Z",
+         "Metrics": {
+          "RowCount": 3
+         }
+        },
+        {
+         "Id": "63C6F9F8-A907-426A-BFAB-8ED09697F42B",
+         "ParentId": "d072cc16-5452-45e6-ba6c-b30362ceb0a7",
+         "Name": "Execute Query",
+         "Component": "AS",
+         "Start": "2026-11-18T20:13:43.57Z",
+         "End": "2026-11-18T20:13:43.573Z"
+        },
+        {
+         "Id": "6970BEFC-C973-473C-82F0-599A16A853A1",
+         "ParentId": "63C6F9F8-A907-426A-BFAB-8ED09697F42B",
+         "Name": "Serialize Rowset",
+         "Component": "AS",
+         "Start": "2026-11-18T20:13:43.573Z",
+         "End": "2026-11-18T20:13:43.573Z"
+        }
+       ]
+      },
+      "fromCache": false,
+      "dsr": {
+       "Version": 2,
+       "MinorVersion": 1,
+       "DS": [
+        {
+         "N": "DS0",
+         "PH": [
+          {
+           "DM0": [
+            {
+             "S": [
+              {
+               "N": "G0",
+               "T": 1
+              }
+             ],
+             "G0": "No, Only graduate students can apply"
+            },
+            {
+             "G0": "Federal Work-Study Required"
+            },
+            {
+             "G0": "All students can apply"
+            }
+           ]
+          }
+         ],
+         "IC": true,
+         "HAD": true
+        }
+       ]
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "jobIds": [
+   "2f594357-deb1-4828-ab5e-af0e86efe702"
+  ],
+  "results": [
+   {
+    "jobId": "2f594357-deb1-4828-ab5e-af0e86efe702",
+    "result": {
+     "data": {
+      "timestamp": "2026-11-18T20:39:00.062Z",
+      "rootActivityId": "da149c1a-8e2e-44c4-8d5d-880dbd51a53c",
+      "descriptor": {
+       "Select": [
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G0",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Search Job/Department/Position"
+           },
+           "Calc": "G0",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Search Job/Department/Position"
+        }
+       ],
+       "Expressions": {
+        "Primary": {
+         "Groupings": [
+          {
+           "Keys": [
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Search Job/Department/Position"
+             },
+             "Select": 0
+            }
+           ],
+           "Member": "DM0"
+          }
+         ]
+        }
+       },
+       "Limits": {
+        "Primary": {
+         "Id": "L0",
+         "Top": {
+          "Count": 30000
+         }
+        }
+       },
+       "Version": 2
+      },
+      "metrics": {
+       "Version": "1.0.0",
+       "Events": [
+        {
+         "Id": "49d673d2-0b07-4dac-a016-33c8871544a7",
+         "Name": "Execute Semantic Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:39:00.062943Z",
+         "End": "2026-11-18T20:39:00.0941914Z"
+        },
+        {
+         "Id": "42f03e1e-0024-46e7-9d56-c26c52007a17",
+         "ParentId": "49d673d2-0b07-4dac-a016-33c8871544a7",
+         "Name": "Execute DAX Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:39:00.062943Z",
+         "End": "2026-11-18T20:39:00.0941914Z",
+         "Metrics": {
+          "RowCount": 36
+         }
+        },
+        {
+         "Id": "1B04DF71-51A1-4DD3-B016-214108B3FA72",
+         "ParentId": "42f03e1e-0024-46e7-9d56-c26c52007a17",
+         "Name": "Execute Query",
+         "Component": "AS",
+         "Start": "2026-11-18T20:39:00.09Z",
+         "End": "2026-11-18T20:39:00.09Z"
+        },
+        {
+         "Id": "F052F8A7-6555-4E2D-BCBA-5AF3DF9E9B8D",
+         "ParentId": "1B04DF71-51A1-4DD3-B016-214108B3FA72",
+         "Name": "Serialize Rowset",
+         "Component": "AS",
+         "Start": "2026-11-18T20:39:00.09Z",
+         "End": "2026-11-18T20:39:00.09Z"
+        }
+       ]
+      },
+      "fromCache": false,
+      "dsr": {
+       "Version": 2,
+       "MinorVersion": 1,
+       "DS": [
+        {
+         "N": "DS0",
+         "PH": [
+          {
+           "DM0": [
+            {
+             "S": [
+              {
+               "N": "G0",
+               "T": 1
+              }
+             ],
+             "G0": "260825014106 Molecular Biosciences Laboratory Aide 1 STU 100222\tLanguage Lab Aide 1"
+            },
+            {
+             "G0": "260903071836 Research Education Instructional Design Assistant 100100\tAdministrative Aide"
+            },
+            {
+             "G0": "260908071718 Neurology Research Assistant 100060\tResearch Aide 1"
+            },
+            {
+             "G0": "260909044621 Medill - Administration Course Grader Aide 101621\tGrader Aide"
+            },
+            {
+             "G0": "260918072134 Youth Organizations Umbrella (Y.O.U.) Youth Worker *100107 FWS Community Service Aide (Off-Campus FWS agency)*"
+            },
+            {
+             "G0": "260921062825 Office of Community Education Partnerships Community Partnership Intern 100100\tAdministrative Aide"
+            },
+            {
+             "G0": "260921063204 Office of Community Education Partnerships Communications, PR, & Media Student Associate 100100\tAdministrative Aide"
+            },
+            {
+             "G0": "260921085047 Communication Studies Student Ambassador 100100\tAdministrative Aide"
+            },
+            {
+             "G0": "260922085452 Masters in Technology, People, and Policy Program (MTePP) Course Support Technician 101645\tTeacher's Aid"
+            },
+            {
+             "G0": "260923045035 Noyes Cultural Arts Center, City of Evanston Evanston Children's Theatre Rehearsal Assistant *100107 FWS Community Service Aide (Off-Campus FWS agency)*"
+            },
+            {
+             "G0": "260923050149 Noyes Cultural Arts Center-City of Evanston Community Arts Assistant *100107 FWS Community Service Aide (Off-Campus FWS agency)*"
+            },
+            {
+             "G0": "260924060656 Beth Emet, The Free Synagogue Office Assistant *100107 FWS Community Service Aide (Off-Campus FWS agency)*"
+            },
+            {
+             "G0": "260924081151 Communication Studies Short form video editor 100029 Temporary Student"
+            },
+            {
+             "G0": "260928054307 Football Video Football Video Manager 100500\tTeam Manager Aide 1"
+            },
+            {
+             "G0": "260929034036 Office of Undergraduate Financial Aid Front Desk Reception Attendant 100100\tAdministrative Aide"
+            },
+            {
+             "G0": "260929082324 Communication Sciences and Disorders Undergraduate Research Assistant 100199\tResearch Aide 2"
+            },
+            {
+             "G0": "261001032230 Metrosquash Evanston Academic & Program Assistant *100107 FWS Community Service Aide (Off-Campus FWS agency)*"
+            },
+            {
+             "G0": "261001074201 Innovation and New Ventures Data and Marketing Support 100100\tAdministrative Aide"
+            },
+            {
+             "G0": "261002033815 Osher National Resource Center Osher Online Course Moderator 107553\tVirtual Classroom Aide"
+            },
+            {
+             "G0": "261008061009 Chicago Appleseed Center for Fair Courts Administrative Assistant *100107 FWS Community Service Aide (Off-Campus FWS agency)*"
+            },
+            {
+             "G0": "261008083209 The Family Institute at Northwestern University Research Aide 1 100060\tResearch Aide 1"
+            },
+            {
+             "G0": "261008100139 Industrial Engineering & Management Sciences Student Digital Media Intern 100029 Temporary Student"
+            },
+            {
+             "G0": "261014033010 MCC Civil & Environmental Engg Web Developer & Research Data Repository Assistant 100406\tComputer Aide 3"
+            },
+            {
+             "G0": "261014035539 Pathology Core Facility Laboratory Aide 3 100075\tLaboratory Aide 3"
+            },
+            {
+             "G0": "261015123910 Research Computing and Data Services Research Computing Student Consultant 100029 Temporary Student"
+            },
+            {
+             "G0": "261019062409 Evanston/North Shore YWCA Community Access and Enrollment Intern *100107 FWS Community Service Aide (Off-Campus FWS agency)*"
+            },
+            {
+             "G0": "261020045431 Institute for Policy Research Research Assistant 100199\tResearch Aide 2"
+            },
+            {
+             "G0": "261026090817 Office of Undergraduate Research Undergraduate Research Assistant Program - Job Search 100060\tResearch Aide 1"
+            },
+            {
+             "G0": "261026091352 Kellogg Curriculum & Teaching Support Work Study - Administrative Aide 100100\tAdministrative Aide"
+            },
+            {
+             "G0": "261027030338 Molecular Biosciences Federal Work Study Research Aide 100060\tResearch Aide 1"
+            },
+            {
+             "G0": "261027085811 5920 Kellogg Mgt and Organizations Research Assistant – Magazine Digitization 100060\tResearch Aide 1"
+            },
+            {
+             "G0": "261103080733 Connections for the Homeless Graphic Design Specialist *100107 FWS Community Service Aide (Off-Campus FWS agency)*"
+            },
+            {
+             "G0": "261106043014 Dean's Office Front Desk Assistant 100130\tClerical Aide 1"
+            },
+            {
+             "G0": "261109045556 Technical Services: Stage Manager Stage Manager 100081\tTheatre Aide "
+            },
+            {
+             "G0": "261109081639 Center for Connected Learning and Computer Based Modeling Lab Coordinator 100100\tAdministrative Aide"
+            },
+            {
+             "G0": "261110062757 Master of Science in Energy and Sustainability (MSES) MSES Analyst 100029 Temporary Student"
+            }
+           ]
+          }
+         ],
+         "IC": true,
+         "HAD": true
+        }
+       ]
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "jobIds": [
+   "15955be9-6e43-4ddc-bd3f-c1a38c6e4037"
+  ],
+  "results": [
+   {
+    "jobId": "15955be9-6e43-4ddc-bd3f-c1a38c6e4037",
+    "result": {
+     "data": {
+      "timestamp": "2026-11-18T20:13:43.361Z",
+      "rootActivityId": "66ed6c62-37c9-4cd1-810e-ff6645559fd6",
+      "descriptor": {
+       "Select": [
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G0",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Official Job Code/Title"
+           },
+           "Calc": "G0",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Official Job Code and Title"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G1",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Location"
+           },
+           "Calc": "G1",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Location"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G2",
+         "Format": "\\$#,0.00;(\\$#,0.00);\\$#,0.00",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Hourly Wage"
+           },
+           "Calc": "G2",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Sum(Campus Jobs - Admin list.Hourly Wage)"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G3",
+         "Format": "MM/dd/yy",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Posted Date"
+           },
+           "Calc": "G3",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Last date posted"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G4",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Department Name"
+           },
+           "Calc": "G4",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Alternative Department Name"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G5",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Job ID"
+           },
+           "Calc": "G5",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Job ID"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G6",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Approximate Start Date"
+           },
+           "Calc": "G6",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Approximate Start Date"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G7",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "FWS Required?"
+           },
+           "Calc": "G7",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.FWS Required?"
+        },
+        {
+         "Kind": 2,
+         "Value": "M0",
+         "Name": "Min(Campus Jobs - Admin list.Job ID)"
+        }
+       ],
+       "Expressions": {
+        "Primary": {
+         "Groupings": [
+          {
+           "Keys": [
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Official Job Code/Title"
+             },
+             "Select": 0
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Location"
+             },
+             "Select": 1
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Hourly Wage"
+             },
+             "Select": 2
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Posted Date"
+             },
+             "Select": 3
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Department Name"
+             },
+             "Select": 4
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Job ID"
+             },
+             "Select": 5
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Approximate Start Date"
+             },
+             "Select": 6
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "FWS Required?"
+             },
+             "Select": 7
+            }
+           ],
+           "Member": "DM0"
+          }
+         ]
+        }
+       },
+       "Version": 2
+      },
+      "metrics": {
+       "Version": "1.0.0",
+       "Events": [
+        {
+         "Id": "ff3a3e9d-acac-4c8e-9089-da22e2e2bfde",
+         "Name": "Execute Semantic Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:13:43.3617537Z",
+         "End": "2026-11-18T20:13:43.5805082Z"
+        },
+        {
+         "Id": "12d78bcf-e8f6-4d33-9f9d-fe28ea007419",
+         "ParentId": "ff3a3e9d-acac-4c8e-9089-da22e2e2bfde",
+         "Name": "Execute DAX Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:13:43.5336289Z",
+         "End": "2026-11-18T20:13:43.5648774Z",
+         "Metrics": {
+          "RowCount": 36
+         }
+        },
+        {
+         "Id": "DDB75EBE-9D45-4D88-B4AF-1BFFB5D2F7D9",
+         "ParentId": "12d78bcf-e8f6-4d33-9f9d-fe28ea007419",
+         "Name": "Execute Query",
+         "Component": "AS",
+         "Start": "2026-11-18T20:13:43.563Z",
+         "End": "2026-11-18T20:13:43.567Z"
+        },
+        {
+         "Id": "AEDDCF51-3DAA-4F75-83FF-EB0150B50F49",
+         "ParentId": "DDB75EBE-9D45-4D88-B4AF-1BFFB5D2F7D9",
+         "Name": "Serialize Rowset",
+         "Component": "AS",
+         "Start": "2026-11-18T20:13:43.567Z",
+         "End": "2026-11-18T20:13:43.567Z"
+        }
+       ]
+      },
+      "fromCache": false,
+      "dsr": {
+       "Version": 2,
+       "MinorVersion": 1,
+       "DS": [
+        {
+         "N": "DS0",
+         "PH": [
+          {
+           "DM0": [
+            {
+             "S": [
+              {
+               "N": "G0",
+               "T": 1,
+               "DN": "D0"
+              },
+              {
+               "N": "G1",
+               "T": 1,
+               "DN": "D1"
+              },
+              {
+               "N": "G2",
+               "T": 2
+              },
+              {
+               "N": "G3",
+               "T": 7
+              },
+              {
+               "N": "G4",
+               "T": 1,
+               "DN": "D2"
+              },
+              {
+               "N": "G5",
+               "T": 1,
+               "DN": "D3"
+              },
+              {
+               "N": "G6",
+               "T": 1,
+               "DN": "D4"
+              },
+              {
+               "N": "G7",
+               "T": 1,
+               "DN": "D5"
+              },
+              {
+               "N": "M0",
+               "T": 1,
+               "DN": "D6"
+              }
+             ],
+             "C": [
+              0,
+              0,
+              15.4,
+              1794322680000,
+              0,
+              0,
+              0,
+              0,
+              0
+             ]
+            },
+            {
+             "C": [
+              1,
+              1794302460000,
+              1,
+              1,
+              1,
+              1
+             ],
+             "R": 134
+            },
+            {
+             "C": [
+              2,
+              1794226620000,
+              2,
+              2,
+              0,
+              2
+             ],
+             "R": 134
+            },
+            {
+             "C": [
+              3,
+              1793961840000,
+              3,
+              3,
+              3
+             ],
+             "R": 198
+            },
+            {
+             "C": [
+              4,
+              1,
+              16,
+              1793719620000,
+              4,
+              4,
+              4
+             ],
+             "R": 192
+            },
+            {
+             "C": [
+              1793294100000,
+              5,
+              5,
+              5
+             ],
+             "R": 199
+            },
+            {
+             "C": [
+              1,
+              0,
+              1793198460000,
+              6,
+              6,
+              1,
+              6
+             ],
+             "R": 132
+            },
+            {
+             "C": [
+              5,
+              17.05,
+              1793182440000,
+              7,
+              7,
+              0,
+              7
+             ],
+             "R": 130
+            },
+            {
+             "C": [
+              1,
+              16,
+              1793090400000,
+              8,
+              8,
+              8
+             ],
+             "R": 194
+            },
+            {
+             "C": [
+              5,
+              15,
+              1793090340000,
+              9,
+              9,
+              9
+             ],
+             "R": 194
+            },
+            {
+             "C": [
+              17.05,
+              1793032380000,
+              10,
+              10,
+              1,
+              10
+             ],
+             "R": 131
+            },
+            {
+             "C": [
+              6,
+              15.4,
+              1792715880000,
+              11,
+              11,
+              2,
+              11
+             ],
+             "R": 130
+            },
+            {
+             "C": [
+              7,
+              16,
+              1792681320000,
+              12,
+              12,
+              1,
+              12
+             ],
+             "R": 130
+            },
+            {
+             "C": [
+              4,
+              1,
+              17.5,
+              1792507680000,
+              13,
+              13,
+              0,
+              13
+             ],
+             "R": 128
+            },
+            {
+             "C": [
+              0,
+              0,
+              25,
+              1792076040000,
+              14,
+              14,
+              14
+             ],
+             "R": 192
+            },
+            {
+             "C": [
+              8,
+              16.5,
+              1791996480000,
+              15,
+              15,
+              15
+             ],
+             "R": 194
+            },
+            {
+             "C": [
+              9,
+              2,
+              18,
+              1791996420000,
+              16,
+              16,
+              16
+             ],
+             "R": 192
+            },
+            {
+             "C": [
+              0,
+              0,
+              1791480120000,
+              17,
+              17,
+              17
+             ],
+             "R": 196
+            },
+            {
+             "C": [
+              5,
+              16,
+              18,
+              18,
+              18
+             ],
+             "R": 202
+            },
+            {
+             "C": [
+              4,
+              1,
+              20,
+              1791469020000,
+              19,
+              19,
+              3,
+              19
+             ],
+             "R": 128
+            },
+            {
+             "C": [
+              10,
+              2,
+              1790942700000,
+              20,
+              20,
+              0,
+              20
+             ],
+             "R": 132
+            },
+            {
+             "C": [
+              1,
+              0,
+              18,
+              1790872920000,
+              21,
+              21,
+              21
+             ],
+             "R": 192
+            },
+            {
+             "C": [
+              4,
+              1,
+              17,
+              1790872800000,
+              22,
+              22,
+              22
+             ],
+             "R": 192
+            },
+            {
+             "C": [
+              7,
+              0,
+              1790765100000,
+              23,
+              23,
+              23
+             ],
+             "R": 196
+            },
+            {
+             "C": [
+              1,
+              15.4,
+              1790682480000,
+              24,
+              24,
+              24
+             ],
+             "R": 194
+            },
+            {
+             "C": [
+              11,
+              1790599500000,
+              25,
+              25,
+              25
+             ],
+             "R": 198
+            },
+            {
+             "C": [
+              0,
+              18,
+              1790268960000,
+              26,
+              26,
+              26
+             ],
+             "R": 194
+            },
+            {
+             "C": [
+              4,
+              1,
+              1790268900000,
+              27,
+              27,
+              27
+             ],
+             "R": 196
+            },
+            {
+             "C": [
+              16,
+              1790175360000,
+              28,
+              28,
+              28
+             ],
+             "R": 195
+            },
+            {
+             "C": [
+              1790174940000,
+              29,
+              29,
+              29
+             ],
+             "R": 199
+            },
+            {
+             "C": [
+              12,
+              0,
+              1790156160000,
+              30,
+              30,
+              30
+             ],
+             "R": 196
+            },
+            {
+             "C": [
+              1,
+              18,
+              1790009100000,
+              26,
+              31,
+              31
+             ],
+             "R": 194
+            },
+            {
+             "C": [
+              1789997520000,
+              31,
+              32,
+              32
+             ],
+             "R": 199
+            },
+            {
+             "C": [
+              1,
+              1789997340000,
+              33,
+              33
+             ],
+             "R": 213
+            },
+            {
+             "C": [
+              5,
+              2,
+              17.05,
+              32,
+              34,
+              34
+             ],
+             "R": 192,
+             "Ø": 8
+            },
+            {
+             "C": [
+              13,
+              0,
+              16.5,
+              9,
+              35,
+              4,
+              35
+             ],
+             "R": 136
+            }
+           ]
+          }
+         ],
+         "IC": true,
+         "HAD": true,
+         "ValueDicts": {
+          "D0": [
+           "100029 Temporary Student",
+           "100100\tAdministrative Aide",
+           "100081\tTheatre Aide ",
+           "100130\tClerical Aide 1",
+           "*100107 FWS Community Service Aide (Off-Campus FWS agency)*",
+           "100060\tResearch Aide 1",
+           "101621\tGrader Aide",
+           "100199\tResearch Aide 2",
+           "100406\tComputer Aide 3",
+           "100075\tLaboratory Aide 3",
+           "107553\tVirtual Classroom Aide",
+           "100500\tTeam Manager Aide 1",
+           "101645\tTeacher's Aid",
+           "100222\tLanguage Lab Aide 1"
+          ],
+          "D1": [
+           "Evanston Campus (Northwestern University)",
+           "School, Nonprofit, Community Service, or Government agency in Evanston or nearby vicinity",
+           "Chicago Campus (Northwestern University)"
+          ],
+          "D2": [
+           "Master of Science in Energy and Sustainability (MSES)",
+           "Center for Connected Learning and Computer Based Modeling",
+           "Technical Services: Stage Manager",
+           "Dean's Office",
+           "Connections for the Homeless",
+           "Youth Organizations Umbrella (Y.O.U.)",
+           "Research Education",
+           "5920 Kellogg Mgt and Organizations",
+           "Kellogg Curriculum & Teaching Support",
+           "Molecular Biosciences",
+           "Office of Undergraduate Research",
+           "Medill - Administration",
+           "Institute for Policy Research",
+           "Evanston/North Shore YWCA",
+           "Research Computing and Data Services",
+           "MCC Civil & Environmental Engg",
+           "Pathology Core Facility",
+           "Industrial Engineering & Management Sciences",
+           "The Family Institute at Northwestern University",
+           "Chicago Appleseed Center for Fair Courts",
+           "Osher National Resource Center",
+           "Innovation and New Ventures",
+           "Metrosquash Evanston",
+           "Communication Sciences and Disorders",
+           "Office of Undergraduate Financial Aid",
+           "Football Video",
+           "Communication Studies",
+           "Beth Emet, The Free Synagogue",
+           "Noyes Cultural Arts Center-City of Evanston",
+           "Noyes Cultural Arts Center, City of Evanston",
+           "Masters in Technology, People, and Policy Program (MTePP)",
+           "Office of Community Education Partnerships",
+           "Neurology"
+          ],
+          "D3": [
+           "261110062757",
+           "261109081639",
+           "261109045556",
+           "261106043014",
+           "261103080733",
+           "260918072134",
+           "260903071836",
+           "261027085811",
+           "261026091352",
+           "261027030338",
+           "261026090817",
+           "260909044621",
+           "261020045431",
+           "261019062409",
+           "261015123910",
+           "261014033010",
+           "261014035539",
+           "261008100139",
+           "261008083209",
+           "261008061009",
+           "261002033815",
+           "261001074201",
+           "261001032230",
+           "260929082324",
+           "260929034036",
+           "260928054307",
+           "260924081151",
+           "260924060656",
+           "260923050149",
+           "260923045035",
+           "260922085452",
+           "260921085047",
+           "260921063204",
+           "260921062825",
+           "260908071718",
+           "260825014106"
+          ],
+          "D4": [
+           "ASAP (as soon as possible)",
+           "1/4/2027",
+           "10/19/2026",
+           "10/15/2026",
+           "9/21/2026"
+          ],
+          "D5": [
+           "Y"
+          ],
+          "D6": [
+           "261110062757",
+           "261109081639",
+           "261109045556",
+           "261106043014",
+           "261103080733",
+           "260918072134",
+           "260903071836",
+           "261027085811",
+           "261026091352",
+           "261027030338",
+           "261026090817",
+           "260909044621",
+           "261020045431",
+           "261019062409",
+           "261015123910",
+           "261014033010",
+           "261014035539",
+           "261008100139",
+           "261008083209",
+           "261008061009",
+           "261002033815",
+           "261001074201",
+           "261001032230",
+           "260929082324",
+           "260929034036",
+           "260928054307",
+           "260924081151",
+           "260924060656",
+           "260923050149",
+           "260923045035",
+           "260922085452",
+           "260921085047",
+           "260921063204",
+           "260921062825",
+           "260908071718",
+           "260825014106"
+          ]
+         }
+        }
+       ]
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "jobIds": [
+   "e82d0d35-a224-4fc5-8069-5a9d7bc14fb1"
+  ],
+  "results": [
+   {
+    "jobId": "e82d0d35-a224-4fc5-8069-5a9d7bc14fb1",
+    "result": {
+     "data": {
+      "timestamp": "2026-11-18T20:13:43.361Z",
+      "rootActivityId": "cdca3c87-9735-440d-a67d-3cf5b265babd",
+      "descriptor": {
+       "Select": [
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G0",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Position Name"
+           },
+           "Calc": "G0",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Job Title"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G1",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Official Job Code/Title"
+           },
+           "Calc": "G1",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Official Job Code and Title"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G2",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Location"
+           },
+           "Calc": "G2",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Location"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G3",
+         "Format": "\\$#,0.00;(\\$#,0.00);\\$#,0.00",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Hourly Wage"
+           },
+           "Calc": "G3",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Sum(Campus Jobs - Admin list.Hourly Wage)"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G4",
+         "Format": "MM/dd/yy",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Posted Date"
+           },
+           "Calc": "G4",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Last date posted"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G5",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Department Name"
+           },
+           "Calc": "G5",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Alternative Department Name"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G6",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Job ID"
+           },
+           "Calc": "G6",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Job ID"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G7",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Approximate Start Date"
+           },
+           "Calc": "G7",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Approximate Start Date"
+        },
+        {
+         "Kind": 1,
+         "Depth": 0,
+         "Value": "G8",
+         "GroupKeys": [
+          {
+           "Source": {
+            "Entity": "Campus Jobs - Admin list",
+            "Property": "Federal Work-Study"
+           },
+           "Calc": "G8",
+           "IsSameAsSelect": true
+          }
+         ],
+         "Name": "Campus Jobs - Admin list.Federal Work-Study1"
+        }
+       ],
+       "Expressions": {
+        "Primary": {
+         "Groupings": [
+          {
+           "Keys": [
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Position Name"
+             },
+             "Select": 0
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Official Job Code/Title"
+             },
+             "Select": 1
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Location"
+             },
+             "Select": 2
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Hourly Wage"
+             },
+             "Select": 3
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Posted Date"
+             },
+             "Select": 4
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Department Name"
+             },
+             "Select": 5
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Job ID"
+             },
+             "Select": 6
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Approximate Start Date"
+             },
+             "Select": 7
+            },
+            {
+             "Source": {
+              "Entity": "Campus Jobs - Admin list",
+              "Property": "Federal Work-Study"
+             },
+             "Select": 8
+            }
+           ],
+           "Member": "DM0"
+          }
+         ]
+        }
+       },
+       "Version": 2
+      },
+      "metrics": {
+       "Version": "1.0.0",
+       "Events": [
+        {
+         "Id": "e1778924-be0d-4b8c-bb2a-4a7c82839a08",
+         "Name": "Execute Semantic Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:13:43.3617537Z",
+         "End": "2026-11-18T20:13:43.5648774Z"
+        },
+        {
+         "Id": "a1ddde28-cb39-46f8-97bc-e32986854284",
+         "ParentId": "e1778924-be0d-4b8c-bb2a-4a7c82839a08",
+         "Name": "Execute DAX Query",
+         "Component": "DSE",
+         "Start": "2026-11-18T20:13:43.5336289Z",
+         "End": "2026-11-18T20:13:43.5648774Z",
+         "Metrics": {
+          "RowCount": 36
+         }
+        },
+        {
+         "Id": "5FFC76DF-3A79-41D2-B69B-7DE6254B9724",
+         "ParentId": "a1ddde28-cb39-46f8-97bc-e32986854284",
+         "Name": "Execute Query",
+         "Component": "AS",
+         "Start": "2026-11-18T20:13:43.563Z",
+         "End": "2026-11-18T20:13:43.567Z"
+        },
+        {
+         "Id": "4A09F1C1-DFB1-4C59-9A92-D7758CFC0C6F",
+         "ParentId": "5FFC76DF-3A79-41D2-B69B-7DE6254B9724",
+         "Name": "Serialize Rowset",
+         "Component": "AS",
+         "Start": "2026-11-18T20:13:43.567Z",
+         "End": "2026-11-18T20:13:43.567Z"
+        }
+       ]
+      },
+      "fromCache": false,
+      "dsr": {
+       "Version": 2,
+       "MinorVersion": 1,
+       "DS": [
+        {
+         "N": "DS0",
+         "PH": [
+          {
+           "DM0": [
+            {
+             "S": [
+              {
+               "N": "G0",
+               "T": 1,
+               "DN": "D0"
+              },
+              {
+               "N": "G1",
+               "T": 1,
+               "DN": "D1"
+              },
+              {
+               "N": "G2",
+               "T": 1,
+               "DN": "D2"
+              },
+              {
+               "N": "G3",
+               "T": 2
+              },
+              {
+               "N": "G4",
+               "T": 7
+              },
+              {
+               "N": "G5",
+               "T": 1,
+               "DN": "D3"
+              },
+              {
+               "N": "G6",
+               "T": 1,
+               "DN": "D4"
+              },
+              {
+               "N": "G7",
+               "T": 1,
+               "DN": "D5"
+              },
+              {
+               "N": "G8",
+               "T": 1,
+               "DN": "D6"
+              }
+             ],
+             "C": [
+              0,
+              0,
+              0,
+              15.4,
+              1794322680000,
+              0,
+              0,
+              0,
+              0
+             ]
+            },
+            {
+             "C": [
+              1,
+              1,
+              1794302460000,
+              1,
+              1,
+              1,
+              1
+             ],
+             "R": 12
+            },
+            {
+             "C": [
+              2,
+              2,
+              1794226620000,
+              2,
+              2,
+              0
+             ],
+             "R": 268
+            },
+            {
+             "C": [
+              3,
+              3,
+              1793961840000,
+              3,
+              3,
+              0
+             ],
+             "R": 140
+            },
+            {
+             "C": [
+              4,
+              4,
+              1,
+              16,
+              1793719620000,
+              4,
+              4
+             ],
+             "R": 384
+            },
+            {
+             "C": [
+              5,
+              1793294100000,
+              5,
+              5
+             ],
+             "R": 398
+            },
+            {
+             "C": [
+              6,
+              1,
+              0,
+              1793198460000,
+              6,
+              6,
+              1
+             ],
+             "R": 264
+            },
+            {
+             "C": [
+              7,
+              5,
+              17.05,
+              1793182440000,
+              7,
+              7,
+              0,
+              1
+             ],
+             "R": 4
+            },
+            {
+             "C": [
+              8,
+              1,
+              16,
+              1793090400000,
+              8,
+              8,
+              0
+             ],
+             "R": 132
+            },
+            {
+             "C": [
+              9,
+              5,
+              15,
+              1793090340000,
+              9,
+              9
+             ],
+             "R": 388
+            },
+            {
+             "C": [
+              10,
+              17.05,
+              1793032380000,
+              10,
+              10,
+              1,
+              1
+             ],
+             "R": 6
+            },
+            {
+             "C": [
+              11,
+              6,
+              15.4,
+              1792715880000,
+              11,
+              11,
+              2,
+              0
+             ],
+             "R": 4
+            },
+            {
+             "C": [
+              12,
+              7,
+              16,
+              1792681320000,
+              12,
+              12,
+              1
+             ],
+             "R": 260
+            },
+            {
+             "C": [
+              13,
+              4,
+              1,
+              17.5,
+              1792507680000,
+              13,
+              13,
+              0
+             ],
+             "R": 256
+            },
+            {
+             "C": [
+              14,
+              0,
+              0,
+              25,
+              1792076040000,
+              14,
+              14,
+              2
+             ],
+             "R": 128
+            },
+            {
+             "C": [
+              15,
+              8,
+              16.5,
+              1791996480000,
+              15,
+              15,
+              1
+             ],
+             "R": 132
+            },
+            {
+             "C": [
+              16,
+              9,
+              2,
+              18,
+              1791996420000,
+              16,
+              16,
+              0
+             ],
+             "R": 128
+            },
+            {
+             "C": [
+              17,
+              5,
+              0,
+              16,
+              1791480120000,
+              17,
+              17
+             ],
+             "R": 384
+            },
+            {
+             "C": [
+              18,
+              0,
+              18,
+              18,
+              18
+             ],
+             "R": 404
+            },
+            {
+             "C": [
+              19,
+              4,
+              1,
+              20,
+              1791469020000,
+              19,
+              19,
+              3
+             ],
+             "R": 256
+            },
+            {
+             "C": [
+              20,
+              10,
+              2,
+              1790942700000,
+              20,
+              20,
+              0
+             ],
+             "R": 264
+            },
+            {
+             "C": [
+              21,
+              1,
+              0,
+              18,
+              1790872920000,
+              21,
+              21
+             ],
+             "R": 384
+            },
+            {
+             "C": [
+              22,
+              4,
+              1,
+              17,
+              1790872800000,
+              22,
+              22
+             ],
+             "R": 384
+            },
+            {
+             "C": [
+              23,
+              7,
+              0,
+              1790765100000,
+              23,
+              23
+             ],
+             "R": 392
+            },
+            {
+             "C": [
+              24,
+              1,
+              15.4,
+              1790682480000,
+              24,
+              24
+             ],
+             "R": 388
+            },
+            {
+             "C": [
+              25,
+              11,
+              1790599500000,
+              25,
+              25,
+              1
+             ],
+             "R": 140
+            },
+            {
+             "C": [
+              26,
+              0,
+              18,
+              1790268960000,
+              26,
+              26
+             ],
+             "R": 388
+            },
+            {
+             "C": [
+              27,
+              4,
+              1,
+              1790268900000,
+              27,
+              27,
+              0
+             ],
+             "R": 136
+            },
+            {
+             "C": [
+              28,
+              16,
+              1790175360000,
+              28,
+              28
+             ],
+             "R": 390
+            },
+            {
+             "C": [
+              29,
+              1790174940000,
+              29,
+              29
+             ],
+             "R": 398
+            },
+            {
+             "C": [
+              30,
+              12,
+              0,
+              1790156160000,
+              30,
+              30
+             ],
+             "R": 392
+            },
+            {
+             "C": [
+              31,
+              1,
+              18,
+              1790009100000,
+              26,
+              31
+             ],
+             "R": 388
+            },
+            {
+             "C": [
+              32,
+              1789997520000,
+              31,
+              32
+             ],
+             "R": 398
+            },
+            {
+             "C": [
+              33,
+              1,
+              1789997340000,
+              33
+             ],
+             "R": 426
+            },
+            {
+             "C": [
+              34,
+              13,
+              0,
+              16.5,
+              9,
+              34,
+              4
+             ],
+             "R": 256,
+             "Ø": 16
+            },
+            {
+             "C": [
+              12,
+              5,
+              2,
+              17.05,
+              32,
+              35,
+              0
+             ],
+             "R": 272
+            }
+           ]
+          }
+         ],
+         "IC": true,
+         "HAD": true,
+         "ValueDicts": {
+          "D0": [
+           "MSES Analyst",
+           "Lab Coordinator",
+           "Stage Manager",
+           "Front Desk Assistant",
+           "Graphic Design Specialist",
+           "Youth Worker",
+           "Instructional Design Assistant",
+           "Research Assistant – Magazine Digitization",
+           "Work Study - Administrative Aide",
+           "Federal Work Study Research Aide",
+           "Undergraduate Research Assistant Program - Job Search",
+           "Course Grader Aide",
+           "Research Assistant",
+           "Community Access and Enrollment Intern",
+           "Research Computing Student Consultant",
+           "Web Developer & Research Data Repository Assistant",
+           "Laboratory Aide 3",
+           "Research Aide 1",
+           "Student Digital Media Intern",
+           "Administrative Assistant",
+           "Osher Online Course Moderator",
+           "Data and Marketing Support",
+           "Academic & Program Assistant",
+           "Undergraduate Research Assistant",
+           "Front Desk Reception Attendant",
+           "Football Video Manager",
+           "Short form video editor",
+           "Office Assistant",
+           "Community Arts Assistant",
+           "Evanston Children's Theatre Rehearsal Assistant",
+           "Course Support Technician",
+           "Student Ambassador",
+           "Communications, PR, & Media Student Associate",
+           "Community Partnership Intern",
+           "Laboratory Aide 1 STU"
+          ],
+          "D1": [
+           "100029 Temporary Student",
+           "100100\tAdministrative Aide",
+           "100081\tTheatre Aide ",
+           "100130\tClerical Aide 1",
+           "*100107 FWS Community Service Aide (Off-Campus FWS agency)*",
+           "100060\tResearch Aide 1",
+           "101621\tGrader Aide",
+           "100199\tResearch Aide 2",
+           "100406\tComputer Aide 3",
+           "100075\tLaboratory Aide 3",
+           "107553\tVirtual Classroom Aide",
+           "100500\tTeam Manager Aide 1",
+           "101645\tTeacher's Aid",
+           "100222\tLanguage Lab Aide 1"
+          ],
+          "D2": [
+           "Evanston Campus (Northwestern University)",
+           "School, Nonprofit, Community Service, or Government agency in Evanston or nearby vicinity",
+           "Chicago Campus (Northwestern University)"
+          ],
+          "D3": [
+           "Master of Science in Energy and Sustainability (MSES)",
+           "Center for Connected Learning and Computer Based Modeling",
+           "Technical Services: Stage Manager",
+           "Dean's Office",
+           "Connections for the Homeless",
+           "Youth Organizations Umbrella (Y.O.U.)",
+           "Research Education",
+           "5920 Kellogg Mgt and Organizations",
+           "Kellogg Curriculum & Teaching Support",
+           "Molecular Biosciences",
+           "Office of Undergraduate Research",
+           "Medill - Administration",
+           "Institute for Policy Research",
+           "Evanston/North Shore YWCA",
+           "Research Computing and Data Services",
+           "MCC Civil & Environmental Engg",
+           "Pathology Core Facility",
+           "The Family Institute at Northwestern University",
+           "Industrial Engineering & Management Sciences",
+           "Chicago Appleseed Center for Fair Courts",
+           "Osher National Resource Center",
+           "Innovation and New Ventures",
+           "Metrosquash Evanston",
+           "Communication Sciences and Disorders",
+           "Office of Undergraduate Financial Aid",
+           "Football Video",
+           "Communication Studies",
+           "Beth Emet, The Free Synagogue",
+           "Noyes Cultural Arts Center-City of Evanston",
+           "Noyes Cultural Arts Center, City of Evanston",
+           "Masters in Technology, People, and Policy Program (MTePP)",
+           "Office of Community Education Partnerships",
+           "Neurology"
+          ],
+          "D4": [
+           "261110062757",
+           "261109081639",
+           "261109045556",
+           "261106043014",
+           "261103080733",
+           "260918072134",
+           "260903071836",
+           "261027085811",
+           "261026091352",
+           "261027030338",
+           "261026090817",
+           "260909044621",
+           "261020045431",
+           "261019062409",
+           "261015123910",
+           "261014033010",
+           "261014035539",
+           "261008083209",
+           "261008100139",
+           "261008061009",
+           "261002033815",
+           "261001074201",
+           "261001032230",
+           "260929082324",
+           "260929034036",
+           "260928054307",
+           "260924081151",
+           "260924060656",
+           "260923050149",
+           "260923045035",
+           "260922085452",
+           "260921085047",
+           "260921063204",
+           "260921062825",
+           "260825014106",
+           "260908071718"
+          ],
+          "D5": [
+           "ASAP (as soon as possible)",
+           "1/4/2027",
+           "10/19/2026",
+           "10/15/2026",
+           "9/21/2026"
+          ],
+          "D6": [
+           "Federal Work-Study Required",
+           "All students can apply",
+           "No, Only graduate students can apply"
+          ]
+         }
+        }
+       ]
+      }
+     }
+    }
+   }
+  ]
+ }
+]
